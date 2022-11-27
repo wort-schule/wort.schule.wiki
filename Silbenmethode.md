@@ -5,10 +5,10 @@ Unterrichtsmaterialen nach der Silbenmethode arbeiten mit farblich markierten Si
 Rechtschreibphänomene wie Doppelkonsonanten, Wortendungen (-er) und Wörter mit –ie- oder Dehnungs-h können durch die silbenorientierte Methode gut erschlossen werden.
 
 Unterrichtsmaterialien, welche mit farbigen Silben arbeiten:
-    * ABC der Tiere, Mildenberger Verlag sowie die Reihe „Leseraben“
-*     Luna-Fibel, Klett
-*     Jo-Jo-Fibel, Cornelsen
-*     Karibu, Westermann
+* ABC der Tiere, Mildenberger Verlag sowie die Reihe „Leseraben“
+* Luna-Fibel, Klett
+* Jo-Jo-Fibel, Cornelsen
+* Karibu, Westermann
 
 ### Weiterführende Literatur:
 Kuhn, Klaus (2018): Warum ich für die Silbenmethode plädiere.
