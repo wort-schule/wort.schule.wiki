@@ -1,5 +1,3 @@
-FRESCH – Freiburger Rechtschreibschule
-
 Die von Heide Buschmann und Günter J. Renk entwickelte Methode zum systematischen Rechtschreibtraining arbeitet mit fünf Strategien, welche auf der Annahme basieren, dass circa die Hälfte des Standardwortschatzes von Schreibanfänger:innen durch Silbenschwingen erkannt werden und die andere Hälfte der Lexik infolge von Verlängern, Ableiten, Rechtschreibregeln sowie Merkwörter erlernt werden können.
 Die verschiedenen Rechtschreibstrategien werden durch diesbezügliche Strategiesymbole visualisiert.
 
