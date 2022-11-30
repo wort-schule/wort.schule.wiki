@@ -22,12 +22,12 @@ Beispiele:
 
 ### 4. Regeln anwenden
 Mithilfe einiger grundlegender Rechtschreibregeln können Fehler reduzieren werden:
-   *  Großschreibung am Satzanfang
-*     Großschreibung von Nomen
-*     Kleinschreibung von Verben und Adjektiven
-*     „langes I“ (ie)
-*     Vorsilben „vor“ und „ver“
-*     ß oder ss
+* Großschreibung am Satzanfang
+* Großschreibung von Nomen
+* Kleinschreibung von Verben und Adjektiven
+* „langes I“ (ie)
+* Vorsilben „vor“ und „ver“
+* ß oder ss
 
 ### 5. Merkwörter
 Bei konsequenter Anwendung dieser vier Strategien bleiben nur noch wenige echte Merkwörter. Bei ihnen kann leider keine Strategie helfen, die Schreibweise herauszufinden. Diese Wörter müssen schlichtweg auswendig gelernt werden (z. B. Bär, Stadt, Theater…).
